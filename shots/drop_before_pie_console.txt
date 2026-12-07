@@ -1,0 +1,453 @@
+0.7 [error] Failed to load resource: the server responded with a status of 404 (File not found)
+0.8 [error] Failed to load resource: the server responded with a status of 404 (File not found)
+0.8 [error] Failed to load resource: the server responded with a status of 404 (File not found)
+0.9 [log] 
+0.9 [log] ***************************************
+0.9 [log] *  YoYo Games Emscripten Runner V2.0  *
+0.9 [log] ***************************************
+0.9 [log] CommandLine: -game game.unx tutquick raiddrop=pie 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+0.9 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+0.9 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.0 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.0 [log] 
+1.1 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.1 [log] 
+1.1 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.1 [log] 
+1.1 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.1 [log] 
+1.1 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.1 [log] 
+1.1 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.1 [log] 
+1.1 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.1 [log] 
+1.1 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.1 [log] 
+1.1 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.1 [log] 
+1.1 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.1 [log] 
+1.1 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.1 [log] 
+1.4 [log] MemoryManager allocated: 24370
+1.4 [log] 
+1.4 [log] ***************************************
+1.4 [log]  *     GameMaker v2026.0.999.32908    *
+1.4 [log] ***************************************
+1.4 [log] ----------------- EmscriptenWebGLContextAttributes ----------------------------
+1.4 [log] ctx.alpha = 1
+1.4 [log] ctx.depth = 1
+1.4 [log] ctx.stencil = 1
+1.4 [log] ctx.antialias = 0
+1.4 [log] ctx.premultipliedAlpha = 1
+1.4 [log] ctx.preserveDrawingBuffer = 0
+1.4 [log] ctx.powerPreference = 0
+1.4 [log] ctx.failIfMajorPerformanceCaveat = 0
+1.4 [log] ctx.majorVersion = 1
+1.4 [log] ctx.minorVersion = 0
+1.4 [log] ctx.enableExtensionsByDefault = 0
+1.4 [log] ctx.explicitSwapControl = 0
+1.4 [log] ctx.renderViaOffscreenBackBuffer = 0
+1.4 [log] ctx.proxyContextToMainThread = 0
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Prepare cache error Error: unable to cache, API not found
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Starting WAD
+1.4 [log] GML_async_wget2_data called for game.unx
+1.4 [log] __gx_check_cache for game.unx cached files {} manifest files {}
+1.4 [log] in cache game.unx == 0
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] loaded 0% (193536 of 50847644) bytes
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] loaded 37% (19069064 of 50847644) bytes
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.4 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.4 [log] 
+1.5 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.5 [log] 
+1.5 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.5 [log] 
+1.5 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.5 [log] 
+1.5 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.5 [log] 
+1.5 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.5 [log] 
+1.5 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.5 [log] 
+1.5 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.5 [log] 
+1.5 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.5 [log] 
+1.5 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.5 [log] 
+1.5 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.5 [log] 
+1.5 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.5 [log] 
+1.5 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.5 [log] 
+1.5 [log] loaded 87% (44670320 of 50847644) bytes
+1.5 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.5 [log] 
+1.5 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.5 [log] 
+1.5 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.5 [log] 
+1.5 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.5 [log] 
+1.5 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.5 [log] 
+1.5 [log] loaded 100% (50847644 of 50847644) bytes
+1.6 [log] Success Loaded game file 0x6eaaa0 size 50847644
+1.6 [log] 00000000 464f524d94df070347454e38e0000000 FORM....GEN8....
+1.6 [log] 00000010 01110000ac052700bc052700a7860100 ......'...'.....
+1.6 [log] 00000020 80969800000000000000000000000000 ................
+1.6 [log] 00000030 0000000000000000ac05270002000000 ..........'.....
+1.6 [log] 0307df5c c4b4a2d0a7d040503c81f04a1a5a6a25 ......@P<..J.Zj%
+1.6 [log] 0307df6c 3ca7b8f4cff7667d77e47a5a7bbfc2fb <.....f}w.zZ{...
+1.6 [log] 0307df7c f57f06412fd7fffc5dc914e14243cb00 ..A/...]...BC..
+1.6 [log] 0307df8c c39000004155444f0400000000000000 ....AUDO........
+1.6 [log] Warning! - <unknown>(0) : Warning: Prevented call into an uninitialised yyal from Audio_EngineInvokeCallback
+1.6 [log] 
+1.6 [log] WGS_RunnerInit called
+1.6 [log] Setting g_ActualDisplayWidth to 390 g_ActualDisplayHeight to 844
+1.6 [log] INI ProjectGuid=
+1.6 [log] Reading File assets/game.unx took 0 ms
+1.6 [log] _GetSaveFileName in:gamecontrollerdb.txt out:_savedata/gamecontrollerdb.txt
+1.6 [log] Window size set to width: 780, height: 1688
+1.6 [log] OpenGL: version string OpenGL ES 2.0 (WebGL 1.0 (OpenGL ES 2.0 Chromium))
+1.6 [log] OpenGL: vendor string WebKit
+1.6 [log] OpenGL GLSL: version string OpenGL ES GLSL ES 1.00 (WebGL GLSL ES 1.0 (OpenGL ES GLSL ES 1.0 Chromium))
+1.6 [log] OpenGL version - detected 2.0
+1.6 [log] OpenGL: VBOs supported
+1.6 [log] OpenGL: Non-power-of-two textures supported
+1.6 [log] Extensions: ANGLE_instanced_arrays EXT_blend_minmax EXT_clip_control EXT_color_buffer_half_float EXT_depth_clamp EXT_disjoint_timer_query EXT_float_blend EXT_frag_depth EXT_polygon_offset_clamp EXT_shader_texture_lod EXT_texture_compression_bptc EXT_texture_compression_rgtc EXT_texture_filter_anisotropic EXT_texture_mirror_clamp_to_edge EXT_sRGB OES_element_index_uint OES_fbo_render_mipmap OES_standard_derivatives OES_texture_float OES_texture_float_linear OES_texture_half_float OES_texture_half_float_linear OES_vertex_array_object WEBGL_color_buffer_float WEBGL_compressed_texture_astc WEBGL_compressed_texture_etc WEBGL_compressed_texture_etc1 WEBGL_compressed_texture_s3tc WEBGL_compressed_texture_s3tc_srgb WEBGL_debug_renderer_info WEBGL_debug_shaders WEBGL_depth_texture WEBGL_draw_buffers WEBGL_lose_context WEBGL_multi_draw WEBGL_polygon_mode GL_ANGLE_instanced_arrays GL_EXT_blend_minmax GL_EXT_clip_control GL_EXT_color_buffer_half_float GL_EXT_depth_clamp GL_EXT_disjoint_timer_query GL_EXT_float_blend GL_EXT_frag_depth GL_EXT_polygon_offset_clamp GL_EXT_shader_texture_lod GL_EXT_texture_compression_bptc GL_EXT_texture_compression_rgtc GL_EXT_texture_filter_anisotropic GL_EXT_texture_mirror_clamp_to_edge GL_EXT_sRGB GL_OES_element_index_uint GL_OES_fbo_render_mipmap GL_OES_standard_derivatives GL_OES_texture_float GL_OES_texture_float_linear GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_vertex_array_object GL_WEBGL_color_buffer_float GL_WEBGL_compressed_texture_astc GL_WEBGL_compressed_texture_etc GL_WEBGL_compressed_texture_etc1 GL_WEBGL_compressed_texture_s3tc GL_WEBGL_compressed_texture_s3tc_srgb GL_WEBGL_debug_renderer_info GL_WEBGL_debug_shaders GL_WEBGL_depth_texture GL_WEBGL_draw_buffers GL_WEBGL_lose_context GL_WEBGL_multi_draw GL_WEBGL_polygon_mode
+1.6 [log] About to check extension!OpenGL: packed 24bit depth/8bit stencil supported
+1.6 [log] Anisotropic filtering supported, max aniso 16
+1.6 [log] OpenGL: 4 channel half-float surface formats supported (through extensions)
+1.6 [log] OpenGL: 4 channel float surface formats supported (through extensions)
+1.8 [log] Collision Event time(microsecs)=100
+1.8 [log] Variable_Global_Init()
+1.8 [log] PrepareGame()
+1.8 [log] Audio_Init()
+1.8 [log] Audio group 0 -> Loaded
+1.8 [log] GAMEPAD: Initialising SDL support
+1.8 [log] Attempting to set gamepadcount to 4
+1.8 [log] GAMEPAD: Setting up initial connections
+1.8 [log] GAMEPAD: Number of detected joysticks/controllers: 0
+1.8 [log] Game_Prepare()
+1.8 [log] Script_Prepare() 
+1.9 [log] TimeLine_Prepare() 
+1.9 [log] Object_Prepare() 
+1.9 [log] Room_Prepare() 
+1.9 [log] Finished PrepareGame() 
+1.9 [log] Run_Start
+1.9 [log] Done g_EffectsManager.Init()
+1.9 [log] Done RenderStateManager
+1.9 [log] CreateColPairs took 0.000000s 0 usecs for 17 object types obj_col_numb=0 physobjcount=0 resizes 0 final size 0
+1.9 [log] Done ObjectLists
+1.9 [log] Done Extension_Initialize
+1.9 [log] About to startroom
+1.9 [log] Window size set to width: 780, height: 1688
+1.9 [log] FURN 77 n=83 start=400 max2=210 min3=430 gear2=386 left=14 mindecor=18
+1.9 [log] ROUND OPTIONS round_t1a $36 s34 round_t2a $148 s37 round_t3a $430 s44 round_t4a $820 s40 round_t5a $1650 s42 
+1.9 [log] OVEN OPTIONS oven_toast frame6 fid6 oven_hearth frame7 fid7 oven_steel $520 holds6 bake5.20 vibe1 q0.04 oven_belt $980 holds3 bake3 vibe0 q0.01 oven_dome $2200 holds4 bake5.40 vibe5 q0.12 
+1.9 [log] _GetSaveFileName in:ovens/measurements.json out:_savedata/ovens/measurements.json
+1.9 [log] _GetSaveFileName in:ovens/oven_1star_handmedown_back.png out:_savedata/ovens/oven_1star_handmedown_back.png
+1.9 [log] _GetSaveFileName in:assets/ovens/oven_1star_handmedown_back.png out:_savedata/assets/ovens/oven_1star_handmedown_back.png
+1.9 [log] OVEN SPR ovens/oven_1star_handmedown_back.png id=ref sprite __newsprite665 w=128
+1.9 [log] _GetSaveFileName in:ovens/oven_1star_handmedown_front.png out:_savedata/ovens/oven_1star_handmedown_front.png
+1.9 [log] _GetSaveFileName in:assets/ovens/oven_1star_handmedown_front.png out:_savedata/assets/ovens/oven_1star_handmedown_front.png
+1.9 [log] OVEN SPR ovens/oven_1star_handmedown_front.png id=ref sprite __newsprite666 w=128
+1.9 [log] _GetSaveFileName in:ovens/oven_1star_handmedown_glass.png out:_savedata/ovens/oven_1star_handmedown_glass.png
+1.9 [log] _GetSaveFileName in:assets/ovens/oven_1star_handmedown_glass.png out:_savedata/assets/ovens/oven_1star_handmedown_glass.png
+1.9 [log] OVEN SPR ovens/oven_1star_handmedown_glass.png id=ref sprite __newsprite667 w=128
+1.9 [log] OVEN PIE oven_toast 42.0x16.8
+1.9 [log] _GetSaveFileName in:ovens/oven_2star_brick_hearth_back.png out:_savedata/ovens/oven_2star_brick_hearth_back.png
+1.9 [log] _GetSaveFileName in:assets/ovens/oven_2star_brick_hearth_back.png out:_savedata/assets/ovens/oven_2star_brick_hearth_back.png
+1.9 [log] OVEN SPR ovens/oven_2star_brick_hearth_back.png id=ref sprite __newsprite668 w=128
+1.9 [log] _GetSaveFileName in:ovens/oven_2star_brick_hearth_front.png out:_savedata/ovens/oven_2star_brick_hearth_front.png
+1.9 [log] _GetSaveFileName in:assets/ovens/oven_2star_brick_hearth_front.png out:_savedata/assets/ovens/oven_2star_brick_hearth_front.png
+1.9 [log] OVEN SPR ovens/oven_2star_brick_hearth_front.png id=ref sprite __newsprite669 w=128
+1.9 [log] _GetSaveFileName in:ovens/oven_2star_brick_hearth_glass.png out:_savedata/ovens/oven_2star_brick_hearth_glass.png
+1.9 [log] _GetSaveFileName in:assets/ovens/oven_2star_brick_hearth_glass.png out:_savedata/assets/ovens/oven_2star_brick_hearth_glass.png
+1.9 [log] OVEN SPR ovens/oven_2star_brick_hearth_glass.png id=ref sprite __newsprite670 w=128
+1.9 [log] OVEN PIE oven_hearth 33.0x13.2
+1.9 [log] _GetSaveFileName in:ovens/oven_3star_steel_deck_back.png out:_savedata/ovens/oven_3star_steel_deck_back.png
+1.9 [log] _GetSaveFileName in:assets/ovens/oven_3star_steel_deck_back.png out:_savedata/assets/ovens/oven_3star_steel_deck_back.png
+1.9 [log] OVEN SPR ovens/oven_3star_steel_deck_back.png id=ref sprite __newsprite671 w=128
+1.9 [log] _GetSaveFileName in:ovens/oven_3star_steel_deck_front.png out:_savedata/ovens/oven_3star_steel_deck_front.png
+1.9 [log] _GetSaveFileName in:assets/ovens/oven_3star_steel_deck_front.png out:_savedata/assets/ovens/oven_3star_steel_deck_front.png
+1.9 [log] OVEN SPR ovens/oven_3star_steel_deck_front.png id=ref sprite __newsprite672 w=128
+1.9 [log] _GetSaveFileName in:ovens/oven_3star_steel_deck_glass.png out:_savedata/ovens/oven_3star_steel_deck_glass.png
+1.9 [log] _GetSaveFileName in:assets/ovens/oven_3star_steel_deck_glass.png out:_savedata/assets/ovens/oven_3star_steel_deck_glass.png
+1.9 [log] OVEN SPR ovens/oven_3star_steel_deck_glass.png id=ref sprite __newsprite673 w=128
+1.9 [log] OVEN PIE oven_steel 45.0x18.0
+1.9 [log] _GetSaveFileName in:ovens/oven_4star_conveyor_back.png out:_savedata/ovens/oven_4star_conveyor_back.png
+1.9 [log] _GetSaveFileName in:assets/ovens/oven_4star_conveyor_back.png out:_savedata/assets/ovens/oven_4star_conveyor_back.png
+1.9 [log] OVEN SPR ovens/oven_4star_conveyor_back.png id=ref sprite __newsprite674 w=128
+1.9 [log] _GetSaveFileName in:ovens/oven_4star_conveyor_front.png out:_savedata/ovens/oven_4star_conveyor_front.png
+1.9 [log] _GetSaveFileName in:assets/ovens/oven_4star_conveyor_front.png out:_savedata/assets/ovens/oven_4star_conveyor_front.png
+1.9 [log] OVEN SPR ovens/oven_4star_conveyor_front.png id=ref sprite __newsprite675 w=128
+1.9 [log] OVEN PIE oven_belt 48.0x19.2
+1.9 [log] _GetSaveFileName in:ovens/oven_5star_woodfired_dome_back.png out:_savedata/ovens/oven_5star_woodfired_dome_back.png
+1.9 [log] _GetSaveFileName in:assets/ovens/oven_5star_woodfired_dome_back.png out:_savedata/assets/ovens/oven_5star_woodfired_dome_back.png
+1.9 [log] OVEN SPR ovens/oven_5star_woodfired_dome_back.png id=ref sprite __newsprite676 w=128
+1.9 [log] _GetSaveFileName in:ovens/oven_5star_woodfired_dome_front.png out:_savedata/ovens/oven_5star_woodfired_dome_front.png
+1.9 [log] _GetSaveFileName in:assets/ovens/oven_5star_woodfired_dome_front.png out:_savedata/assets/ovens/oven_5star_woodfired_dome_front.png
+1.9 [log] OVEN SPR ovens/oven_5star_woodfired_dome_front.png id=ref sprite __newsprite677 w=128
+1.9 [log] OVEN PIE oven_dome 31.5x12.6
+1.9 [log] OVEN LAYERS oven_toast wins1 oven_hearth wins1 oven_steel wins2 oven_belt wins1 oven_dome wins1 
+1.9 [log] SHARE RIVAL n=40 bumped=
+1.9 [log] FURN V2 n=69 start=400 max2=210 min3=430 gear2=276 left=124 mindecor=18 open1=83 left1=317
+1.9 [log] KITCHEN LADDER fid3 Order Counter 1* $28 c1 d1 any | fid46 Crate Desk 1* $34 c1 d1 any | fid47 Teal Diner 2* $140 c2 d2 any | fid69 Diner Counter 2* $160 c2 d2 any | fid24 Service Counter 3* $440 c3 d3 kitchen | fid48 Butcher Block 3* $440 c3 d3 any | fid72 Marble Counter 4* $980 c4 d4 any | fid49 Gold Bar 5* $1700 c5 d5 any | fid50 Banquet Desk 5* $2100 c5 d5 any | fid75 Gold Counter 5* $2100 c5 d5 any | fid4 Prep Table 1* $150 c1 d1 kitchen | fid70 Family Prep 2* $200 c2 d2 kitchen | fid25 Topping Station 3* $430 c3 d3 kitchen | fid73 Stone Prep 4* $900 c4 d4 kitchen | fid76 Show Prep 5* $1800 c5 d5 kitchen | fid5 Upright Fridge 1* $120 c1 d1 kitchen | fid71 Home Fridge 2* $180 c2 d2 kitchen | fid26 Reach-In Fridge 3* $460 c3 d3 kitchen | fid74 Glass Fridge 4* $1040 c4 d4 kitchen | fid77 Gold Fridge 5* $2200 c5 d5 kitchen | 
+1.9 [log] COUNTER WIDE fid3 5x2 key=v2_3
+1.9 [log] KITCHEN1 prep fid4 3x2 zone=kitchen fridge fid5 2x3 zone=kitchen
+1.9 [log] KITCHEN TIERS counter_2 fid69 $160 prep_2 fid70 $200 fridge_2 fid71 $180 counter_4 fid72 $980 prep_4 fid73 $900 fridge_4 fid74 $1040 counter_5 fid75 $2100 prep_5 fid76 $1800 fridge_5 fid77 $2200 
+1.9 [log] DECOR V3 menu_board 3x3 $80 wall_brick 4x3 $40 v2_8 3x3 $18 v2_9 2x3 $120 v2_10 2x3 $180 v2_11 6x5 $90 v2_12 2x3 $500 v2_14 2x3 $40 plant_1a 2x2 $18 plant_2a 2x2 $46 plant_2b 2x2 $70 plant_3b 4x3 $490 plant_5a 2x2 $1450 plant_5b 2x2 $1900 light_5b 2x3 $2000 ent_2a 2x3 $115 ent_3a 2x3 $460 ent_5a 3x2 $2000 ent_5b 3x3 $2600 
+1.9 [log] DECOR HOOPS $145 star 2 between jukebox $115 and dart board $155. PILLAR $60 star 1, 1x1, between brick run $40 and jar light $70. BRICK RUN 4x3 (length stays 4 tiles; depth grew so the diagonal fits).
+1.9 [log] DECOR FLOOR stamp linoleum 64 marble 128
+1.9 [log] DECOR RETIRE PROOF ok=1 n=1 pay=460 bad=1
+1.9 [log] OVEN 3x3 stamped 12
+1.9 [log] STOVE fid82 added to the kitchen tab
+1.9 [log] CITY LOTS n=74 rent=7 landmarks=9 rivals=5 dream=R39 locked waterfront=L28
+1.9 [log] CITY ROUTES cars=17 walks=12 bikes=6 roads=6 edges=8
+1.9 [log] UI FONT sdf=1 bake=32 body=11
+1.9 [log] FONT FIT short=HOT HONEY w=66.7 slot360=49.7 scale360=0.74 slot390=54.7 scale390=0.82 full=PARMESAN SHAVINGS
+2.0 [log] _GetSaveFileName in:slicewars_r3config.json out:_savedata/slicewars_r3config.json
+2.0 [log] CITY FURN n=83
+2.0 [log] NEW GAME
+2.0 [log] REST FURN n=83
+2.0 [log] AUTOSIM BAD FID 82
+2.0 [log] AUTOSIM LEGACY furn_ver=0 fids=6,4,5,3,0,0,0,0,8,12,82,
+2.0 [log] UW MORNING {"rep":50.0,"day":1.0,"heat":0.0,"noto":0.0,"cash":400.0,"closed":false,"last":"","rank":"SMALL CHEESE"}
+2.1 [log] AUTOSIM START {"door":[6.0,7.0],"cooks":2.0,"servers":2.0,"items":[{"r":0.0,"c":1.0,"fid":6.0,"rot":0.0,"fresh":false,"moving":false},{"r":1.0,"c":8.0,"fid":4.0,"rot":0.0,"fresh":false,"moving":false},{"face":"front","r":0.0,"c":12.0,"fid":5.0,"rot":0.0,"fresh":false,"moving":false},{"r":4.0,"c":5.0,"fid":3.0,"rot":0.0,"fresh":false,"moving":false},{"r":7.0,"c":1.0,"fid":0.0,"rot":0.0,"fresh":false,"moving":false},{"r":7.0,"c":11.0,"fid":0.0,"rot":0.0,"fresh":false,"moving":false},{"r":14.0,"c":1.0,"fid":0.0,"rot":0.0,"fresh":false,"moving":false},{"r":14.0,"c":11.0,"fid":0.0,"rot":0.0,"fresh":false,"moving":false},{"r":11.0,"c":1.0,"w":2.0,"fid":8.0,"h":2.0,"rot":0.0,"fresh":false,"moving":false},{"r":10.0,"c":12.0,"fid":12.0,"rot":0.0,"fresh":false,"moving":false},{"r":1.0,"c":5.0,"fid":82.0,"rot":0.0,"fresh":false,"moving":false}],"tier":"SMALL","cash":400.0,"rec":{"cooks":2.0,"servers":2.0},"seats":16.0,"econ":"","ovens":1.0,"rent":60.0}
+2.1 [log] TUT START cash=400 furn_ver=0 fids=6@1,0 4@8,1 5@12,0 3@5,4 0@1,7 0@11,7 0@1,14 0@11,14 8@1,11 12@12,10 82@5,1 
+2.1 [log] _GetSaveFileName in:slicewars_r3sv.json out:_savedata/slicewars_r3sv.json
+2.1 [log] SAVE tut ok=1 day=1 cash=400
+2.1 [log] REST FURN n=83
+2.1 [log] SHOP DAY 1 energy_on=0 energy=10
+2.2 [log] ROUND SEATS NESWNESWNESWNESW blocked=0 total=16
+2.2 [log] V7D REACH pass=52 home=41 spot=[ 227.24,116 ] | oven tile=47 (c2,r3) to=5 back=5 | stove tile=51 (c6,r3) to=1 back=1 | prep tile=54 (c9,r3) to=2 back=2 | prephome tile=41 (c11,r2) to=5 back=5 | fridge tile=11 (c11,r0) to=7 back=7
+2.2 [log] V7D PLANT c1,r11 2x2
+2.2 [log] V7D SEATS stand=95 | t c1,r7 3x3 N=ok E=ok S=ok W=ok | t c11,r7 3x3 N=ok E=ok S=ok W=ok | t c1,r14 3x3 N=ok E=ok S=ok W=ok | t c11,r14 3x3 N=ok E=ok S=ok W=ok
+2.2 [log] V7C PREP SIDE tile=41 face=3
+2.2 [log] CREW SHIFT cook crew_look=0
+2.2 [log] CREW SHIFT server crew_look=3
+2.3 [log] TUT GATE day=1 tut_on=1 energy_on=0 autorestock=1
+2.3 [log] Total memory used = 16962651 (0x0102d45b) bytes 16.18MB
+2.3 [log] Free memory = 5042224 (0x004cf030) bytes 4.81MB
+2.3 [log] Peak memory used = 22008715 (0x014fd38b) bytes 20.99MB
+2.3 [log] **********************************.
+2.3 [log] Entering main loop.
+2.3 [log] **********************************.
+2.3 [log] RES SURF 780x1688 PORT 780x1688
+8.6 [log] _GetSaveFileName in:v7c/lamp_L1.png out:_savedata/v7c/lamp_l1.png
+8.6 [log] _GetSaveFileName in:assets/v7c/lamp_l1.png out:_savedata/assets/v7c/lamp_l1.png
+8.6 [log] _GetSaveFileName in:v7c/lamp_R1.png out:_savedata/v7c/lamp_r1.png
+8.6 [log] _GetSaveFileName in:assets/v7c/lamp_r1.png out:_savedata/assets/v7c/lamp_r1.png
+8.6 [log] _GetSaveFileName in:v7c/lamp_L2.png out:_savedata/v7c/lamp_l2.png
+8.6 [log] _GetSaveFileName in:assets/v7c/lamp_l2.png out:_savedata/assets/v7c/lamp_l2.png
+8.6 [log] _GetSaveFileName in:v7c/lamp_R2.png out:_savedata/v7c/lamp_r2.png
+8.6 [log] _GetSaveFileName in:assets/v7c/lamp_r2.png out:_savedata/assets/v7c/lamp_r2.png
+8.6 [log] _GetSaveFileName in:v7c/lamp_L3.png out:_savedata/v7c/lamp_l3.png
+8.6 [log] _GetSaveFileName in:assets/v7c/lamp_l3.png out:_savedata/assets/v7c/lamp_l3.png
+8.6 [log] _GetSaveFileName in:v7c/lamp_R3.png out:_savedata/v7c/lamp_r3.png
+8.6 [log] _GetSaveFileName in:assets/v7c/lamp_r3.png out:_savedata/assets/v7c/lamp_r3.png
+8.6 [log] _GetSaveFileName in:v7c/lamp_glow.png out:_savedata/v7c/lamp_glow.png
+8.6 [log] _GetSaveFileName in:assets/v7c/lamp_glow.png out:_savedata/assets/v7c/lamp_glow.png
+8.6 [log] LAMPS 6
+8.7 [log] PG_SAFE_TOP 0
+8.7 [log] PG_FIT_QUERY fs=0PG_FIT_STATE offer
+8.7 [log] PG_FIT_QUERY fs=0
+10.2 [log] focuscb::focus event received
+10.2 [log] TUT GO
+10.4 [log] V7D STOVE cook at stove tile=51 pot=0 clock=661
+10.6 [log] V7D STOVE pot=1 clock=662
+10.7 [log] V7D STOVE pot=2 clock=663
+10.9 [log] V7D STOVE pot=3 clock=664
+11.0 [log] V7D STOVE pot=4 clock=665
+11.2 [log] V7D STOVE pot=5 clock=666
+11.3 [log] V7D STOVE pot=6 clock=667
+11.6 [log] V7D STOVE sauce used pot=5 clock=669
+12.0 [log] V7D FRESH SAUCE q=0.75 clock=672
+12.2 [log] SIT E
+12.4 [log] OVEN PIZZA canvas 33x13.20 fr=3
+12.5 [log] SPEED 4 clock=675.12
+14.1 [log] RAIDDROP PRE case=pie tickets=0 ready=0 pizzas=1 ing=2 slot_res=-1 cust_server=0
+14.1 [log] HOME FLIP START {"pet":"safe","chairs":0.0,"hold":false,"who":"BRUNO'S BIG CRUST","nudge":true,"sec":3.3973333333333331,"walk":true,"floor":4.3679999999999994,"stars":1.0,"cap":8.0,"people":"safe","key":"v2_0"}
+14.1 [log] CREW RAID OUT n=2 instant=0
+14.1 [log] RAID SHUT clock=685.10 custs=1
+14.1 [log] RAIDDROP POST pie in_ready=0 unassigned=1 requeued_raw=1 OK=0
+14.9 [log] CREW RAID SILL role=cook
+14.9 [log] CREW RAID SILL role=server
+15.4 [log] CREW RAID GONE role=cook
+15.4 [log] CREW RAID GONE role=server
+18.2 [log] HOME FLIP DONE {"pet":"safe","chairs":0.0,"people":"safe","who":"BRUNO'S BIG CRUST","sec":3.3973333333333331,"stars":1.0,"key":"v2_0"}
+18.2 [log] WRECK SET key=v2_0 moved=0 out=0 seats=12 order=0 food=1 to_seat=0 price=9
+18.2 [log] FLIP MARK day=1 seats=12
+18.2 [log] SAVE wreck ok=1 day=1 cash=400
+18.2 [log] SAVE DAYCASH why=wreck ok=1 live=398 stored=400 repair=0 rep_live=50.0 rep_stored=50.0
+19.8 [log] CREW RAID BACK n=2
+19.8 [log] RAID OPEN clock=685.10 custs=1
+19.8 [log] RAIDDROP REOPEN case=pie
+19.8 [log] V7D STOVE sauce used pot=4 clock=685
+20.2 [log] V7D FRESH SAUCE q=0.75 clock=688
+21.5 [log] V7D STOVE sauce used pot=3 clock=696
+21.9 [log] SIT N
+22.6 [log] V7D FRESH SAUCE q=0.75 clock=703
+22.6 [log] SIT S
+23.0 [log] V7D STOVE sauce used pot=2 clock=706
+23.3 [log] RAIDDROP RESULT case=pie OK pie delivered pizzas=4 ing=10
+23.5 [log] V7D FRESH SAUCE q=0.75 clock=709
+24.6 [log] V7D STOVE sauce used pot=1 clock=715
+25.1 [log] V7D FRESH SAUCE q=0.75 clock=718
+25.2 [log] SIT W
+25.6 [log] ALERT oven: A PIZZA IS BURNING IN THE OVEN! (slowed to 1x)
