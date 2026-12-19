@@ -9,7 +9,7 @@
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
     <meta http-equiv="Pragma" content="no-cache" />
     <meta http-equiv="Expires" content="0" />
-    <meta name="pizza-build" content="e147f19" />
+    <meta name="pizza-build" content="2797bdf" />
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
     <meta name="viewport" content="viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" />
 
@@ -465,7 +465,7 @@
           if (!window.fetch) return;
           fetch("../../version.json?t=" + Date.now(), { cache: "no-store" })
             .then(function (r) { return r.ok ? r.json() : null; })
-            .then(function (j) { if (j && j.build && j.build !== "e147f19") location.replace("../../" + location.search); })
+            .then(function (j) { if (j && j.build && j.build !== "2797bdf") location.replace("../../" + location.search); })
             .catch(function () {});
         }
         check();
@@ -624,7 +624,24 @@
       }
     } catch (e) {}
   }
+  // PGD-78: tell the game the box the 390x844 buffer is stretched into, so screens that care
+  // (title NEW GAME setup) can lay out for the real proportions on short phones.
+  function tellView() {
+    var b = window.pgFitBox;
+    if (!b || !(b.w > 0) || !(b.h > 0)) return;
+    var key = b.w + "x" + b.h;
+    if (window.pgViewSent === key) return;
+    try {
+      var g = (typeof __js_get_gml === "function") ? __js_get_gml() : null;
+      var fn = g && g.gml_Script_gmcallback_pg_view;
+      if (typeof fn === "function") {
+        fn(null, null, b.w, b.h);
+        window.pgViewSent = key;
+      }
+    } catch (e) {}
+  }
   setInterval(tellSafe, 400);
+  setInterval(tellView, 400);
 })();
 
 </script>
@@ -891,7 +908,7 @@
       var startingAspect;
       var Module = {
         // cache busting: runner.wasm / runner.data are requested as name?v=BUILD
-        locateFile: function (path, prefix) { return (prefix || "") + path + "?v=e147f19"; },
+        locateFile: function (path, prefix) { return (prefix || "") + path + "?v=2797bdf"; },
         preRun: [],
         postRun: [],
         print: (function () {
@@ -1044,11 +1061,11 @@
 
       function manifestFilesMD5()
       {
-        return [ "82ee24b6ed539f0d634ab4a5b779f6d5",
+        return [ "ae49b056c315d640ae09b38fa7b50197",
 "8a63a9bae1c85aa83f3140e38e7d655d",
 "16032eb2c26cd5a8356d14ebe38c5ac8",
 "e8f1e8db8cf996f8715a6f2164c2e44e",
-"07d593d3c8ac3ed6d69011683000a657" ];
+"81f4f43f24a98f0aa5fa2aeea80493cd" ];
       }
 
       function onFirstFrameRendered()
@@ -1762,7 +1779,7 @@
         wallpaper_update_config(JSON.stringify(wallpaperConfig));
       }
     </script>
-    <script async type="text/javascript" src="runner.js?v=e147f19"></script>
+    <script async type="text/javascript" src="runner.js?v=2797bdf"></script>
 
     <!-- Custom BodyEnd code is injected here -->
     
